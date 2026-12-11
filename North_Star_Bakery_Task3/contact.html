@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Contact and Pre-orders | North Star Bakery</title>
+<link href="styles.css" rel="stylesheet"/></head>
+<body><a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+<a class="brand" href="index.html"><img alt="North Star Bakery home" src="assets/bakery-logo.png" width="150"/></a>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a aria-current="page" href="contact.html">Contact and Pre-orders</a></li>
+</ul>
+</nav>
+</header>
+<main class="container" id="main-content">
+<h1>Contact us and request a pre-order</h1>
+<div class="contact-layout"><section class="panel contact-info">
+<h2>Location and hours</h2>
+<p>Neighborhood shop in the Twin Cities area (sample location).</p>
+<p>Sample hours: Tuesday to Sunday, 7 am to 3 pm.</p>
+</section><section class="panel request-panel">
+<h2>Request form</h2>
+<p>Fields marked with an asterisk (*) are required.</p>
+<p>This is a practice form. It does not send real orders. Please use sample details only.</p>
+<form action="contact.html" autocomplete="off" method="get">
+<fieldset>
+<legend>Your contact information</legend>
+<p><label for="name">Name *</label><br/>
+<input autocomplete="name" id="name" name="name" required="" type="text"/></p>
+<p><label for="email">Email *</label><br/>
+<input autocomplete="email" id="email" name="email" required="" type="email"/></p>
+</fieldset>
+<fieldset>
+<legend>Request details</legend>
+<p><label for="request">Request type *</label><br/>
+<select id="request" name="request" required="">
+<option value="">Choose a request type</option>
+<option value="preorder">Pre-order</option>
+<option value="question">General question</option>
+</select></p>
+<p><label for="pickup">Pickup date (for pre-orders)</label><br/>
+<input id="pickup" name="pickup" type="date"/></p>
+<p><label for="details">Item details or question *</label><br/>
+<textarea cols="30" id="details" name="details" required="" rows="5"></textarea></p>
+<p><label for="allergies">Allergy notes (optional)</label><br/>
+<textarea cols="30" id="allergies" name="allergies" rows="3"></textarea></p>
+</fieldset>
+<p><button type="submit">Submit request (demo)</button></p>
+</form>
+</section></div>
+
+</main>
+<footer class="site-footer">
+<p>North Star Bakery | Fresh bread, friendly faces.</p>
+<p><a href="contact.html">Contact us for pickup requests</a></p>
+</footer>
+</body>
+</html>
